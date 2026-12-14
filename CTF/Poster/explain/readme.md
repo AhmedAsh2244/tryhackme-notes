@@ -103,36 +103,20 @@ Lateral Movement -> alison
 User Flag
 Privilege Escalation -> sudo su from alison
 Root Flag
+
 Lessons Learned
 Do not expose a database to the internet.
 A weak password breaks any other hardening.
+
 Do not store credentials in plaintext files.
+
 sudo (ALL : ALL) ALL practically means root.
+
 Cron jobs running as root must be reviewed carefully.
+
 Tools Used
 Nmap, Metasploit, PostgreSQL, Linux Enumeration
 
-LinkedIn Post - Copy From Here
-Solved the Poster room on TryHackMe ✅
-
-A Medium room, but the lesson in it is heavy.
-
-It started with PostgreSQL exposed on port 5432.
-A weak password for the postgres account opened everything:
-
-Hashdump for users
-File Read and got dark's credentials from /home/dark/credentials.txt
-RCE via COPY FROM PROGRAM and got a shell as postgres
-Lateral movement to alison
-User Flag
-Then sudo su -> root
-Root Flag
-Top 3 lessons from this room:
-1- A database should never be exposed to the internet.
-2- Credentials in plaintext files are a disaster.
-3- sudo (ALL : ALL) ALL means this user is practically root.
-
-This room confirmed for me that correct enumeration wins, not having many tools.
 
 
 
