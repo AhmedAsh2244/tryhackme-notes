@@ -25,6 +25,7 @@ I document every room I solve with full methodology: enumeration → exploitatio
 | Overlay CTF | Network | Nmap → SSH |
 | OhSINT | OSINT | Open Source Intelligence |
 | Simple CTF | Web | FTP → SSH → Cron |
+| poster | network |PostgreSQL → enumeration → ssh → root|
 
 ## How I Work
 - Manual enumeration first: Nmap, Gobuster, manual checks
