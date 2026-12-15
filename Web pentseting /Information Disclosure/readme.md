@@ -1,4 +1,5 @@
 Information Disclosure - PortSwigger Web Security Academy
+
 Overview
 Completed the Information Disclosure module on PortSwigger Web Security Academy.
 This vulnerability occurs when a web application unintentionally exposes sensitive information such as source code, credentials, internal paths, backup files, or version control data.
