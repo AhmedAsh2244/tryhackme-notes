@@ -26,6 +26,8 @@ I document every room I solve with full methodology: enumeration → exploitatio
 | OhSINT | OSINT | Open Source Intelligence |
 | Simple CTF | Web | FTP → SSH → Cron |
 | poster | network |PostgreSQL → enumeration → ssh → root|
+|easypeasy| network +web | scanning  → enumeration → ssh → root |
+|Heart Bleed| web | nmap  → vuln → metasploit |
 
 ## How I Work
 - Manual enumeration first: Nmap, Gobuster, manual checks
