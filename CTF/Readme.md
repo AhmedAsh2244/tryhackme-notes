@@ -28,9 +28,9 @@ I document every room I solve with full methodology: enumeration → exploitatio
 | poster | network |PostgreSQL → enumeration → ssh → root|
 |easypeasy| network +web | scanning  → enumeration → ssh → root |
 |Heart Bleed| web | nmap  → vuln → metasploit |
-|Couch| network | 
-|basic pentesting|
-|rootme| 
+|Couch| network | scanning → CouchDB enumeration → exploit → shell → root
+|basic pentesting| network + web |scanning → SMB/web enumeration → hydra → ssh → privilege escalation
+|rootme| 	web + network |scanning → gobuster → upload bypass → reverse shell → SUID privilege escalation
 
 
 
